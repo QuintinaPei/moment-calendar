@@ -1,2 +1,18 @@
-# moment-calendar
-Moment · 每日照片日历 | https://quintinapei.github.io/moment-calendar/
+# Moment · 每日照片日历
+
+[打开照片日历](https://quintinapei.github.io/moment-calendar/)
+
+点「记录今天」或选择任意日期，选一张照片，可以写一句话。保存后，照片会贴在那天的日历格子里。点击照片可以放大、编辑、替换或删除。切换到「相册」可按月浏览。第一次打开时看到的是 AI 生成的示例照片，首次保存后会自动隐藏。
+
+## 保存和迁移
+
+- 照片在设备上转成最长边不超过 1920 像素的 JPEG，连同文字一起保存在当前浏览器的 IndexedDB。请自行保留原图。
+- 网页不会把照片发给 GitHub。使用同一设备、同一浏览器配置的人可以看到记录。同源网页共享浏览器的存储权限。
+- 隐私模式、清理网站数据、设备存储不足都可能导致数据丢失。请定期在右上角「…」里导出全部记录。JSON 备份包含照片和文字，未经加密，请妥善保存。
+- 在另一个浏览器打开日历，点「…」选择「从备份恢复」。只补充缺少的日期，已有记录保持不变。
+
+## 运行
+
+无需构建。在此目录执行 `python3 -m http.server 8000 --bind 127.0.0.1`，访问 http://127.0.0.1:8000/ 即可。GitHub Pages 使用 main 分支根目录发布。
+
+手写字体 [Caveat](https://github.com/googlefonts/caveat) 随附 [SIL Open Font License 1.1](OFL.txt)。
